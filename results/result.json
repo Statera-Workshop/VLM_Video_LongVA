@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_longva",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "repeated replies equal, above the reference",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.64,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.097,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 09:25",
+ "notes": "LongVA 7B (Zhang et al. 2024), one image as 2 x 2 tiles with 2 x 2 pooling (UniRes); weights lmms-lab/LongVA-7B; shape 0.770, relation 0.510; parsable replies 200/200; peak VRAM 15.0 GiB; seed 777"
+}
